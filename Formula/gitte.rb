@@ -5,23 +5,23 @@ class Gitte < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.3.2/gitte-0.3.2-aarch64-macos.tar.gz"
-      sha256 "dd0342ab3b7bd726380f8614f2429d93473137a6f60a9ec0858e42ee0f54f2a0"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.3.3/gitte-0.3.3-aarch64-macos.tar.gz"
+      sha256 "93c2628934c519c4561ee305076a193910c7af93624538f8f713fe96644851c8"
     end
     on_intel do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.3.2/gitte-0.3.2-x86_64-macos.tar.gz"
-      sha256 "facd8a1e6796a18cf135d232f5e96e3f01649d0126ced02552a2244a924466c2"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.3.3/gitte-0.3.3-x86_64-macos.tar.gz"
+      sha256 "7f89e2f6be38bc826657caded7aca97fa71d37cc3bb69c896522d1c9e764f751"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.3.2/gitte-0.3.2-aarch64-linux.tar.gz"
-      sha256 "580636375be67f8a170053b22b9375947aca2b77a5980c1a1a486ccad604ff79"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.3.3/gitte-0.3.3-aarch64-linux.tar.gz"
+      sha256 "ef1ad830cef5569b7d2249c6f7c6e20fe94540249c52085e77154dd7f1056bdd"
     end
     on_intel do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.3.2/gitte-0.3.2-x86_64-linux.tar.gz"
-      sha256 "43d0812f20be071b2853419f390ae9ab9f15cc42d890a554f264e10cd2692e31"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.3.3/gitte-0.3.3-x86_64-linux.tar.gz"
+      sha256 "b31d7e5f042060eaea440a50461785b1b094f365d9f5182271cc1d300a688c50"
     end
   end
 
