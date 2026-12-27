@@ -1,28 +1,28 @@
 class Gitte < Formula
   desc "Simple Git client for the terminal"
   homepage "https://github.com/gowizzard/gitte"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.3.1/gitte-0.3.1-aarch64-macos.tar.gz"
-      sha256 "64230c41cb3a2fd640c171156508bbe575d5ead7105d4af92d24eaf4bc51dcbe"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.3.2/gitte-0.3.2-aarch64-macos.tar.gz"
+      sha256 "dd0342ab3b7bd726380f8614f2429d93473137a6f60a9ec0858e42ee0f54f2a0"
     end
     on_intel do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.3.1/gitte-0.3.1-x86_64-macos.tar.gz"
-      sha256 "afbff4beca219f4152947fe71a45acf6cd910f2df4760757551f20a79f6a1029"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.3.2/gitte-0.3.2-x86_64-macos.tar.gz"
+      sha256 "facd8a1e6796a18cf135d232f5e96e3f01649d0126ced02552a2244a924466c2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.3.1/gitte-0.3.1-aarch64-linux.tar.gz"
-      sha256 "42a72d837bfc4ff65003460cc2cea7d0b9a23ae068bb323e8e2a8e3d2a66c073"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.3.2/gitte-0.3.2-aarch64-linux.tar.gz"
+      sha256 "580636375be67f8a170053b22b9375947aca2b77a5980c1a1a486ccad604ff79"
     end
     on_intel do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.3.1/gitte-0.3.1-x86_64-linux.tar.gz"
-      sha256 "537c68f16f31924fe225f390e638019203a6bda37e71f2bdd7c3326ff9b9bf33"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.3.2/gitte-0.3.2-x86_64-linux.tar.gz"
+      sha256 "43d0812f20be071b2853419f390ae9ab9f15cc42d890a554f264e10cd2692e31"
     end
   end
 
