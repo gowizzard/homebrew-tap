@@ -1,7 +1,6 @@
 class Gitte < Formula
   desc "Simple Git client for the terminal"
   homepage "https://github.com/gowizzard/gitte"
-  version "0.3.2"
   license "MIT"
 
   on_macos do
