@@ -5,23 +5,23 @@ class Gitte < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.5.2/gitte-0.5.2-aarch64-macos.tar.gz"
-      sha256 "5c1140aff2a9f185b17cb87c892d353bfb8588548c168e927415cf80da7083a5"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.6.0/gitte-0.6.0-aarch64-macos.tar.gz"
+      sha256 "648bfea9bd2e53dabdb2dadb8856cd1e95fed65b8ecd0db36de17d36c91c02ec"
     end
     on_intel do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.5.2/gitte-0.5.2-x86_64-macos.tar.gz"
-      sha256 "3e1dc5789c6004399eda2276bc790c642d92e4f9a995a5e6b3406fdbefc06af7"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.6.0/gitte-0.6.0-x86_64-macos.tar.gz"
+      sha256 "be469825817aaf6bce1b0c9981f4811d5e89c6e54b2f571bdd0d67bbbc0ff3ac"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.5.2/gitte-0.5.2-aarch64-linux.tar.gz"
-      sha256 "d454fa48bdc0ef470c3c0fd5c3383bd094a461900b2e88d6fc430831843abed5"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.6.0/gitte-0.6.0-aarch64-linux.tar.gz"
+      sha256 "9d2c5adbec119b9f3ea124b235d5bab652f7dcf5512e747f37ca4e30525cf5e6"
     end
     on_intel do
-      url "https://github.com/gowizzard/gitte/releases/download/v0.5.2/gitte-0.5.2-x86_64-linux.tar.gz"
-      sha256 "3171120074e65f3c06545d59cc7b36ba6752bc07e554faf98575a5a1ce43e5bb"
+      url "https://github.com/gowizzard/gitte/releases/download/v0.6.0/gitte-0.6.0-x86_64-linux.tar.gz"
+      sha256 "86ce41f416ad7004d07fb54be1b34f6f415aada02d7415159a6f70d983955743"
     end
   end
 
